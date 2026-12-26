@@ -58,7 +58,7 @@ img,video{display:block;max-width:100%}
 .hero p{font-size:clamp(19px,2vw,24px);font-weight:500;margin:10px 0 24px}
 .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 @media(min-aspect-ratio:1/1){.hero h1{font-size:min(9vw,15svh)}}
-.lg svg{display:block;height:min(42svh,100vw);width:auto;aspect-ratio:704/1000;overflow:visible}.hero::after{background:linear-gradient(#0000 86%,#000)!important}.lg svg{height:min(53svh,126vw)}.lift{animation:lift 7s ease-in-out infinite alternate}@keyframes lift{from{transform:translateY(16px)}to{transform:translateY(-34px)}}
+.lg svg{display:block;height:min(42svh,100vw);width:auto;aspect-ratio:704/1000;overflow:visible}.hero::after{background:linear-gradient(#0000 86%,#000)!important}.lg svg{height:min(53svh,126vw)}.lg svg{height:clamp(170px,100svh - 430px,min(53svh,126vw))}.hero .big{font-weight:700;margin:10px 0 6px}.hero .sub{font-size:16px;line-height:1.4;font-weight:400;margin:0 0 20px;text-wrap:balance}.hero .full{display:none}@media(max-width:1023px){.hero .big{font-size:18px;margin:8px 0 4px}}@media(min-width:1024px){.hero .few{display:none}.hero .full{display:block;font-size:clamp(17px,1.5vw,20px);line-height:1.45;max-width:58ch;margin-bottom:22px}}.lift{animation:lift 7s ease-in-out infinite alternate}@keyframes lift{from{transform:translateY(16px)}to{transform:translateY(-34px)}}
 .sky{position:absolute;inset:0;width:100%;height:100%;opacity:.55}.sky.wide{display:none}
 .pines{position:absolute;left:0;bottom:0;width:100%;height:min(30svh,300px)}
 .hero{background:radial-gradient(90% 46% at 50% 92%,#0f7a70,#0f7a7000),#000!important}
@@ -82,7 +82,9 @@ img,video{display:block;max-width:100%}
 <path fill="#30dfd0" d="M-128 6C-126-12-66-24 0-24S126-12 128 6 66 38 0 38-130 24-128 6Z"/><path fill="none" stroke="#04211f" stroke-width="6" stroke-linecap="round" d="M-108 8C-60 24 60 24 108 8"/>
 <path fill="#04211f" d="M-84-6a7 6 0 1 0 14 0a7 6 0 1 0-14 0M-45 0a7 6 0 1 0 14 0a7 6 0 1 0-14 0M-7 2a7 6 0 1 0 14 0a7 6 0 1 0-14 0M31 0a7 6 0 1 0 14 0a7 6 0 1 0-14 0M70-6a7 6 0 1 0 14 0a7 6 0 1 0-14 0"/></g></svg></div>
     <h1>BELASCO MEDIA</h1>
-    <p>Videos that make people want to walk in.</p>
+    <p class="big">More than content.</p>
+    <p class="sub few">We film your story.<br>We build your brand.<br>We handle the rest.<br>Front to back, it's off your hands.</p>
+    <p class="sub full">We film the people behind your business, build how people see you, and handle the work behind it. Front end to back end, it's off your hands.</p>
     <div class="acts"><a class="btn" href="#book">Book a free call</a><a class="btn line" href="#work">See the work</a></div></div>
 </section>
 
